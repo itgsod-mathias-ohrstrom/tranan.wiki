@@ -15,7 +15,7 @@ Stefan fyller 50 och vill ha en fest på en lyxrestaurang, han ska bjuda hela si
 **Scenario 1.2**
 Stefan är nu 55 och han känner för att gå på restaurang med sin familj. Han minns den han var på under hanns 50års dag men han mins inte vart den låg så han går in på deras hemsida men denna gång gör han det på sin mobil för att han inte har tillgänglighet till en dator, för att kolla vart det låg. Han tar och kollar vad det har ändrat i menyn och bokar ett bord för 4.
 
-**Persona 2: Carl-Wilhelm von Niedersachsen**
+**Persona 2: Carl-Wilhelm von Niedersachsen:**
 Carl-Wilhelm är en tysk affärsman i 70-årsåldern som har smak för utländska delikatessrätter och jakt. Han äger ett stort internationellt hotellföretag vilket han ärvt av sin avlidna far och han bor i en av sina fyra herrgårdar. På grund av hans intresse i jakt så har han inget medlidande för djur och bryr sig därför inte om maten han serveras är för vegetarianer eller inte. 
 
 På grund av en långt varande konflikt med sina bröder gällande deras arv så har Carl-Wilhelm drabbats av förtroende svårigheter och behöver därför få omfattande information gällande restaurang-personal. Han har också otroligt svårt för användandet av datorer och uppskattar därför om hemsidan är simpel att navigera och att man boka bord via telefon. 
