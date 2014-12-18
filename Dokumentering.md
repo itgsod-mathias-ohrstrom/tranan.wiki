@@ -10,7 +10,7 @@ Som man kan se på bilden nedan så är vår mockup anpassad efter rule of third
 
 **Proximity:** Alla knappar (länkar) som tar en till de olika sidorna är på samma höjd och på en linje med minimalt mellanrum. 
 
-![](http://i.imgur.com/Vb63NbH.png)
+![](http://i.imgur.com/FJpy9yB.png)
 
 **Anpassning till målgrupper och flödesschema/sitemap**
 
