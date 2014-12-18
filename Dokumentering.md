@@ -13,3 +13,16 @@ Som man kan se på bilden nedan så är vår mockup anpassad efter rule of third
 ![](http://i.imgur.com/Vb63NbH.png)
 
 **Anpassning till målgrupper och flödesschema/sitemap**
+
+Eftersom vi har valt att göra en lyxrestaurang så har vi valt att göra en simpel design då våran målgrupp är “överklassare” och är oftast lite äldre och gillar bättre simpla designer då de är lättare att förstå. Även om man inte är äldre så är simpel design en passande design för våran målgrupp och scenarios.
+
+
+När man kommer in på sidan så kommer man först att mötas av menyraden där man kan välja mellan: Hem, Om oss, Bokning, meny och karta. Sen under menyn så ska det finnas ett bildspel på foton av restaurangen och några maträtter.
+
+Under "Om oss” kommer det finnas info om personalen och historian av restaurangen.
+
+Under Bokning så kommer man ser hur bordens uppläggning är och välja vilket av borden som du ska boka.
+
+Under menyn så kommer man se vilka rätter som restaurangen erbjuder och vilka ingredienser den har och se vad priserna är.
+
+Under karta så kommer man se en bild på vart restaurangen ligger och vilken address den ligger på
