@@ -2,7 +2,7 @@
 
 Som man kan se på bilden nedan så är vår mockup anpassad efter rule of thirds och allt är centrerat för att inte förvirra personen som kommer att använda vår hemsida (DETTA GÄLLER FÖR VARJE SIDA). Vi har också använt oss av CRAP (Contrast, Repetition, Alignment och Proximity). 
 
-**Contrast:** Vi använder oss av färgen blå för att få användaren att fokusera på funktionsrutan.(DETTA GÄLLER FÖR VARJE SIDA)  
+**Contrast:** Vi använder oss av färgen blå för att få användaren att fokusera på funktionsrutan i mockupen men har senare ändrat färgerna till vitt/svart på den riktiga hemsidan för att vi tycker att det passar bättre och att det blir enklare för färgblinda att använda.(DETTA GÄLLER FÖR VARJE SIDA)  
 
 **Repetition:** Alla knappar på vår sida ser likadana ut eftersom att dem delar samma funktion. Vår logo har också samma utseende på varje sida.(DETTA GÄLLER FÖR VARJE SIDA) 
 
