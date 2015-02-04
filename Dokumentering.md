@@ -8,7 +8,7 @@ Som man kan se på bilden nedan så är vår mockup anpassad efter rule of third
 
 **Alignment:** Som vi nämnde tidigare; allting på hemsidan är centrerat och alla knappar är på samma höjd på varje sida. (DETTA GÄLLER FÖR VARJE SIDA)
 
-**Proximity:** Alla knappar (länkar) som tar en till de olika sidorna är på samma höjd och på en linje med minimalt mellanrum. 
+**Proximity:** Alla knappar (länkar) som tar en till de olika sidorna är på samma höjd och på en linje med minimalt mellanrum. *Uppdaterad: Efter feedback har vi arrangerat om knapparna för att det ska bli lättare att navigera sidan för användaren.*
 
 ![](http://i.imgur.com/FJpy9yB.png)
 
