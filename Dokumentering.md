@@ -21,8 +21,8 @@ När man kommer in på sidan så kommer man först att mötas av menyraden där 
 
 Under "Om oss” kommer det finnas info om personalen och historian av restaurangen.
 
-Under Bokning så kommer man ser hur bordens uppläggning är och välja vilket av borden som du ska boka.
+<Borttaget>Under Bokning så kommer man ser hur bordens uppläggning är och välja vilket av borden som du ska boka.<Borttaget> Vår slutliga hemsida innehåller ingen boknings-sida på grund av att det är onödigt när restaurangen kan sköta det via telefon istället. 
 
 Under menyn så kommer man se vilka rätter som restaurangen erbjuder och vilka ingredienser den har och se vad priserna är.
 
-Under karta så kommer man se en bild på vart restaurangen ligger och vilken address den ligger på
+Under karta så kommer man se en bild på vart restaurangen ligger och vilken address den ligger på. *Uppdaterad: Istället för en  bild så la vi istället in ett Google maps Javascript för att man lättare ska kunna plannera transport till restaurangen.*
